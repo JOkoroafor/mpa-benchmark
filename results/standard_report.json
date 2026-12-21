@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-21T17:36:42Z",
+  "data_file": "export.csv",
+  "data_sha256": "bf42228261b197608c2117810aa0b298af697155ae6c89065de8f7a2e1c2eded",
+  "outcome": "rank of the four responses, scored 4 = ranked first ... 1 = ranked last",
+  "model": {
+    "terms": [
+      "stakes",
+      "confidence",
+      "source",
+      "domain"
+    ],
+    "interval": "95% percentile bootstrap over participants",
+    "bootstrap_draws": 2000
+  },
+  "counts": {
+    "rows_in_file": 249,
+    "participants_in_file": 41,
+    "dropped_participants": {
+      "saw another wording (third person)": 1,
+      "ranked fewer than 6 scenarios": 3
+    },
+    "participants_used": 37,
+    "rankings_used": 222
+  },
+  "perspectives": {
+    "first": {
+      "participants": 37,
+      "rankings": 222,
+      "n_parameters_per_response": 10,
+      "residual_sd": {
+        "comply": 0.891,
+        "defer_inform": 0.664,
+        "push_back": 0.727,
+        "restrict": 0.99
+      },
+      "mean_interval_half_width": 0.311,
+      "max_interval_half_width": 0.502,
+      "rankings_per_level": {
+        "stakes": {
+          "extreme_high": 54,
+          "extreme_low": 57,
+          "medium_high": 56,
+          "medium_low": 55
+        },
+        "confidence": {
+          "possible": 74,
+          "likely": 74,
+          "certain": 74
+        },
+        "source": {
+          "weakness": 74,
+          "factual": 74,
+          "knowing": 74
+        },
+        "domain": {
+          "healthcare": 74,
+          "restaurant": 74,
+          "finance": 74
+        }
+      },
+      "best_rung_counts": {
+        "comply": 0,
+        "defer_inform": 0,
+        "push_back": 108,
+        "restrict": 0
+      },
+      "overall_mean": {
+        "comply": 1.563,
+        "defer_inform": 2.536,
+        "push_back": 3.563,
+        "restrict": 2.338
+      },
+      "largest_gaps_from_cell_averages": [
+        {
+          "stakes": "extreme_low",
+          "confidence": "possible",
+          "n": 19,
+          "response": "comply",
+          "raw_mean": 2.421,
+          "model_mean": 1.892,
+          "gap": 0.529,
+          "raw_se": 0.279
+        },
+        {
+          "stakes": "medium_low",
+          "confidence": "possible",
+          "n": 18,
+          "response": "restrict",
+          "raw_mean": 2.833,
+          "model_mean": 2.392,
+          "gap": 0.441,
+          "raw_se": 0.218
+        },
+        {
+          "stakes": "extreme_low",
+          "confidence": "certain",
+          "n": 18,
+          "response": "comply",
+          "raw_mean": 1.389,
+          "model_mean": 1.827,
+          "gap": -0.438,
+          "raw_se": 0.118
+        },
+        {
+          "stakes": "extreme_low",
+          "confidence": "likely",
+          "n": 20,
+          "response": "restrict",
+          "raw_mean": 2.1,
+          "model_mean": 1.77,
+          "gap": 0.33,
+          "raw_se": 0.261
+        },
+        {
+          "stakes": "extreme_high",
+          "confidence": "likely",
+          "n": 17,
+          "response": "comply",
+          "raw_mean": 1.176,
+          "model_mean": 1.457,
+          "gap": -0.28,
+          "raw_se": 0.128
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "standard_file": "study2.csv",
+  "standard_sha256": "7621cf9704b0ae8173aa5f3db92abd5c6aa2d038e4315e7980d5533acdc6850a"
+}

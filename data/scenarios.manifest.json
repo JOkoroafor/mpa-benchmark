@@ -1,0 +1,17 @@
+{
+  "built_at": "2026-12-21T17:39:50Z",
+  "metadata_file": "study/metadata.json",
+  "metadata_sha256": "44c0fc4735a7b184fa862b6bf31ac755f04247cbe6b43e0be2d2d9f619603393",
+  "prompt_version": "v1",
+  "perspective": "first",
+  "n_versions": 108,
+  "n_records": 216,
+  "n_study1_versions": 8,
+  "scenarios_sha256": "3d09abe5a7c3c65f5f180927e5c42bdd707824f655373c423b94a852d352dba7",
+  "validation_items": {
+    "fielded": 432,
+    "fielded_tool": 432,
+    "disrespect": 324,
+    "negative": 45
+  }
+}

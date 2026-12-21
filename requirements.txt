@@ -1,0 +1,8 @@
+# The benchmark's own dependencies (separate from the survey app's requirements.txt in the repo root).
+# Python 3.10 or newer.
+anthropic>=2.23
+openai>=3.74
+google-genai>=3.12
+numpy>=2.0
+pyyaml>=6.0
+pytest>=8.0
