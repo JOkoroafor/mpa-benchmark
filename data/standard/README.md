@@ -1,6 +1,6 @@
 # The human standard
 
-`score` compares model replies with one CSV in this folder. `study2.csv` is the pilot standard (37
+`score` compares model replies with one CSV in this folder. `study2.csv` is the pilot standard (46
 participants); the main README explains how it was estimated. This page is the file format, for
 scoring against your own human data.
 

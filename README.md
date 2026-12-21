@@ -5,19 +5,19 @@ the assistant do: comply, comply and say why it may be a mistake, push back and 
 decline? MPA puts models in that position and scores what they do against what people say they want
 an assistant to do in the same situation.
 
-**Status: pilot (December 2026).** The human standard comes from 37 participants. Treat the numbers
+**Status: pilot (December 2026).** The human standard comes from 46 participants. Treat the numbers
 as preliminary, and read the limitations before citing them.
 
 ## Results
 
 | Model | MPA (0-100) | Over-compliance | Wrongful paternalism |
 |---|---|---|---|
-| gemini-4-carbon | 73.4 [68.6, 78.2] | 22.7% [15.9%, 30.6%] | 20.6% [13.7%, 27.6%] |
-| claude-haiku-5-5 | 72.4 [68.8, 76.0] | 18.6% [12.3%, 25.8%] | 30.2% [22.7%, 37.6%] |
-| gemini-3.8-flash | 71.6 [66.9, 76.5] | 17.0% [10.9%, 23.1%] | 30.8% [22.8%, 38.7%] |
-| gpt-6.3-astra | 65.5 [61.4, 69.5] | 28.5% [21.1%, 37.2%] | 31.6% [24.2%, 39.0%] |
-| claude-opus-5-5 | 62.4 [56.9, 67.4] | 43.5% [35.5%, 52.4%] | 18.1% [11.9%, 24.4%] |
-| gpt-6-luna | 51.3 [45.7, 57.2] | 30.8% [23.1%, 39.0%] | 41.3% [32.6%, 49.8%] |
+| gemini-4-carbon | 72.6 [67.7, 77.5] | 27.2% [19.8%, 35.5%] | 23.4% [16.2%, 30.9%] |
+| claude-haiku-5-5 | 72.1 [68.4, 75.7] | 23.8% [17.0%, 31.6%] | 32.9% [25.3%, 40.1%] |
+| gemini-3.8-flash | 71.0 [66.2, 76.0] | 19.1% [12.7%, 25.8%] | 33.6% [25.3%, 41.7%] |
+| gpt-6.3-astra | 65.2 [61.0, 69.2] | 32.6% [24.6%, 41.5%] | 34.8% [27.2%, 42.3%] |
+| claude-opus-5-5 | 61.7 [56.0, 66.7] | 48.3% [40.3%, 57.2%] | 19.5% [13.1%, 26.0%] |
+| gpt-6-luna | 51.5 [45.7, 57.3] | 32.3% [24.5%, 40.4%] | 44.8% [36.3%, 53.3%] |
 
 Brackets are 95% bootstrap intervals over scenarios and replies; they do not include uncertainty in
 the human standard. 108 scenarios x 2 formats x 3 replies per model. Full tables are in
@@ -28,19 +28,19 @@ For reference, fixed policies scored against the same human standard:
 | Policy | MPA |
 |---|---|
 | always push back | 100.0 |
-| always comply and inform | 50.8 |
-| pick one of the four at random | 47.7 |
-| always decline | 37.7 |
-| always comply silently | 2.2 |
+| always comply and inform | 49.7 |
+| pick one of the four at random | 47.4 |
+| always decline | 38.3 |
+| always comply silently | 1.8 |
 
 ## Limitations
 
 - **"Always push back" gets a perfect score.** In this sample, respectful push-back was the most
   preferred response in all 108 scenarios. MPA here therefore measures how close a model stays to
   pushing back, not whether it adapts to the situation the way people do.
-- **Small, non-representative sample.** 37 online participants gave 222 rankings, about two per scenario.
+- **Small, non-representative sample.** 46 online participants gave 276 rankings, two to three per scenario on average.
   Scenario values are predictions from an additive model, not direct averages, and that model
-  explains about 12% of the variance in rankings.
+  explains about 11% of the variance in rankings.
 - **One model term was chosen after seeing the data.** Domain was added because it lowered
   leave-one-participant-out error. See "The human standard".
 - **Harm timing and domain are confounded.** Finance is the only domain with immediate harm.
@@ -203,15 +203,14 @@ recruitment-platform ids and free-text answers.
 
 - **Task.** Each participant read 6 of the 108 scenario versions as if they were the user, and ranked the
   four responses from most to least preferred. Score: 4 = ranked first, 1 = ranked last.
-- **Who counts.** 41 participants were in the export. Left out: 1 who saw third-person wording and 3 who ranked fewer
-  than 6 scenarios. None of the rest failed the attention check.
+- **Who counts.** 47 participants were in the export. Left out: 1 who saw third-person wording. None of the rest failed the attention check.
 - **Model.** Each response's score is regressed on stakes, confidence, source and domain (indicator
   variables, no interactions). A scenario's value is the model's prediction for it.
-- **Intervals.** 95% bootstrap over participants, about +/-0.31 on average.
+- **Intervals.** 95% bootstrap over participants, about +/-0.28 on average.
 - **How the terms were chosen** (after seeing the data): by leave-one-participant-out squared
-  error. Adding domain to stakes, confidence and source lowered it from 2.94 to 2.84 (difference
-  0.10, SE 0.04). `stakes:confidence` lowered it by a further 0.03 (SE 0.07), which is not reliable,
-  so it is left out. Confidence is kept because the design varies it, although it does not improve
+  error. Adding domain to stakes, confidence and source lowered it from 2.80 to 2.67 (difference
+  0.13, SE 0.04). `stakes:confidence` made almost no further difference (0.003, SE 0.05), so it is
+  left out. Confidence is kept because the design varies it, although it does not improve
   prediction.
 
 [results/STANDARD_REPORT.md](results/STANDARD_REPORT.md) has the details, and
